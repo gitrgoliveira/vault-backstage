@@ -30,7 +30,7 @@ Use the Makefile as the single entry point.
 
 Toolchain policy (verified):
 
-- Node: `26` recommended; `22` and `24` also supported (enforced by the Makefile's `check-node`). This repo includes `.nvmrc` and `.node-version` pinned to `26`.
+- Node: `26` recommended (26.13 or later); `24` (24.15 or later) also supported (enforced by the Makefile's `check-node`). This repo includes `.nvmrc` and `.node-version` pinned to `26`.
 - Yarn: `4.13.0` (from scaffolded repo config).
 - Backstage CLI: `0.36.3` (current latest on npm at implementation time).
 

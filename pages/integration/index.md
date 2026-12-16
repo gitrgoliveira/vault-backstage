@@ -71,7 +71,7 @@ Before you begin, you need:
 
 - A Backstage backend on the [new backend system](https://backstage.io/docs/backend-system/) (the backend plugin uses `createBackendModule`)
 - A Backstage app on the [new frontend system](https://backstage.io/docs/frontend-system/) (`createApp` from `@backstage/frontend-defaults`). If your app still uses the classic frontend, plan the [app migration](https://backstage.io/docs/frontend-system/building-apps/migrating/) before you start — it is the largest prerequisite on this list.
-- Node.js 22, 24, or 26 (we recommend 26)
+- Node.js 24 or 26 (we recommend 26)
 - An HCP Terraform organization with a team token that has permissions to manage workspaces, projects, variable sets, and no-code modules
 - A GitHub personal access token (classic) with the `read:packages` scope, to install the plugins from GitHub Packages
 - An HCP Vault cluster with the `admin` namespace configured
