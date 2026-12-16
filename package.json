@@ -58,7 +58,8 @@
     "adm-zip@npm:0.6.0": "0.6.1",
     "qs@npm:~6.15.1": "6.17.1",
     "websocket-driver@npm:^0.7.4": "0.8.3",
-    "websocket-driver@npm:>=0.5.1": "0.8.3"
+    "websocket-driver@npm:>=0.5.1": "0.8.3",
+    "prismjs@npm:~1.27.0": "1.30.0"
   },
   "prettier": "@backstage/cli/config/prettier",
   "lint-staged": {
