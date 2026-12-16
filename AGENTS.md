@@ -20,7 +20,7 @@ Dependency rules:
 
 Conventions baked into the Makefile (don't re-introduce the bugs they fix):
 - Tests run with `CI=true` so Jest runs **once**; a bare `yarn test`/`backstage-cli repo test` enters watch mode and hangs.
-- `build`/`lint`/`tsc`/`test`/`dev` depend on a `node_modules` sentinel (auto-installs only when `package.json`/`yarn.lock` change) and `check-node` (Node `22 || 24 || 26`; `.nvmrc` = 26, required by `isolated-vm@7`).
+- `build`/`lint`/`tsc`/`test`/`dev` depend on a `node_modules` sentinel (auto-installs only when `package.json`/`yarn.lock` change) and `check-node` (Node `24 || 26`; `.nvmrc` = 26, required by `isolated-vm@7`).
 
 ## Layout
 

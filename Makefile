@@ -19,9 +19,9 @@ versions: ## Show active tool versions
 	@echo "Node: $(NODE_VERSION)"
 	@echo "Yarn: $(YARN_VERSION)"
 
-check-node: ## Verify supported Node major version (22, 24, or 26)
-	@if [ "$(NODE_MAJOR)" != "22" ] && [ "$(NODE_MAJOR)" != "24" ] && [ "$(NODE_MAJOR)" != "26" ]; then \
-		echo "Unsupported Node version $(NODE_VERSION). Use Node 26 (recommended, isolated-vm@7 requires it), 24, or 22."; \
+check-node: ## Verify supported Node major version (24 or 26)
+	@if [ "$(NODE_MAJOR)" != "24" ] && [ "$(NODE_MAJOR)" != "26" ]; then \
+		echo "Unsupported Node version $(NODE_VERSION). Use Node 26 (recommended, isolated-vm@7 requires it) or 24."; \
 		exit 1; \
 	fi
 
