@@ -13665,7 +13665,6 @@ __metadata:
     cross-env: "npm:^10.1.0"
     react: "npm:^18.0.2"
     react-dom: "npm:^18.0.2"
-    react-router: "npm:^6.30.3"
     react-router-dom: "npm:^6.30.2"
     react-use: "npm:^17.6.1"
   languageName: unknown
@@ -27214,7 +27213,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react-router@npm:6.30.6, react-router@npm:^6.30.3":
+"react-router@npm:6.30.6":
   version: 6.30.6
   resolution: "react-router@npm:6.30.6"
   dependencies:
